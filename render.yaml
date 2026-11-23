@@ -4,3 +4,34 @@ services:
     runtime: static
     buildCommand: ""
     staticPublishPath: .
+    routes:
+      - type: redirect
+        source: /egypt
+        destination: /egypt.html
+      - type: redirect
+        source: /egypt-en
+        destination: /egypt-en.html
+      - type: redirect
+        source: /saudi
+        destination: /saudi.html
+      - type: redirect
+        source: /saudi-en
+        destination: /saudi-en.html
+      - type: redirect
+        source: /uae
+        destination: /uae.html
+      - type: redirect
+        source: /uae-en
+        destination: /uae-en.html
+      - type: redirect
+        source: /en
+        destination: /en.html
+      - type: redirect
+        source: /tr
+        destination: /tr.html
+      - type: redirect
+        source: /tr-ugc
+        destination: /tr-ugc.html
+      - type: redirect
+        source: /tr-influencer
+        destination: /tr-influencer.html
