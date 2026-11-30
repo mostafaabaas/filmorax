@@ -89,4 +89,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://filmorax.com/saudi-product.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://filmorax.com/saudi-product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://filmorax.com/saudi-product-en.html"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://filmorax.com/saudi-product-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://filmorax.com/saudi-product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://filmorax.com/saudi-product-en.html"/>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
