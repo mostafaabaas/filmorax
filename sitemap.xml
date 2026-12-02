@@ -105,4 +105,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://filmorax.com/uae-product.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://filmorax.com/uae-product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://filmorax.com/uae-product-en.html"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://filmorax.com/uae-product-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://filmorax.com/uae-product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://filmorax.com/uae-product-en.html"/>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
